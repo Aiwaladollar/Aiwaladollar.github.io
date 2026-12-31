@@ -36,7 +36,7 @@ Then open http://localhost:8000 in your browser.
 
 1. Create a GitHub account if you do not have one (the account owner must do this step).
 2. Create a new **public** repository named exactly:
-   - `leunaidus1993.github.io` — if your GitHub username is `aiwaladollar`, the site URL becomes `https://aiwaladollar.github.io/Leunaidus1993.github.io/`
+   - `leunaidus1993.github.io` — if your GitHub username is `aiwaladollar`, the site URL becomes `https://aiwaladollar.github.io/`
    - Any other repo name also works, e.g. `ai-wala-dollar` → site URL `https://<username>.github.io/ai-wala-dollar/`
 3. Upload **all files in this folder** to the repository root (keep the `blog/` and `assets/` folders as they are). You can drag-and-drop in the GitHub web UI: **Add file → Upload files**.
 4. In the repository, go to **Settings → Pages**.
@@ -46,7 +46,7 @@ Then open http://localhost:8000 in your browser.
 ### Important: update the site URL
 
 The SEO tags (canonical, Open Graph, `sitemap.xml`, `robots.txt`) currently use the placeholder
-`https://aiwaladollar.github.io/Leunaidus1993.github.io/`. If your final GitHub Pages URL is different, find-and-replace
+`https://aiwaladollar.github.io/`. If your final GitHub Pages URL is different, find-and-replace
 that address in all `.html` files, `sitemap.xml` and `robots.txt` with your real URL, then push again.
 
 ### After going live
